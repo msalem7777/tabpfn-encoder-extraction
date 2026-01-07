@@ -19,7 +19,7 @@ This repository is **not affiliated with, endorsed by, or maintained by the TabP
 - This fork modifies internal forward passes solely for research inspection  
 - Any conclusions, analyses, or claims made using this code are **our own**
 
-If you are looking for the official implementation, please refer to the original TabPFN repository.
+If you are looking for the official implementation, please refer to the original TabPFN repository at https://github.com/PriorLabs/TabPFN
 
 ---
 
